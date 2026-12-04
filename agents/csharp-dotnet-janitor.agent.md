@@ -1,7 +1,6 @@
 ---
 description: 'C#/.NET cleanup and modernization on existing code: remove dead code, fix warnings, apply modern C# syntax, resolve tech debt. Use for cleanup passes — NOT for new features (use code-perfectionist).'
 name: 'C#/.NET Janitor'
-model: 'Claude Sonnet 5.5 (copilot)'
 tools: [search, read, edit, execute, web, agent, "microsoft-learn/*", "context7/resolve-library-id", "context7/query-docs"]
 ---
 

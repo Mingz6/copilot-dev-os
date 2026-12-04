@@ -1,7 +1,6 @@
 ---
 name: 'Zero-Interrupt Orchestrator'
 description: 'Autonomous full-pipeline agent. Takes a brief, answers its own ambiguities, then runs the whole lifecycle without stopping: investigate → auto-grill → SDD → implement → TDD → evaluator gate → fix → verify, looping until all 6 evaluators pass (max 6 iterations), with subagents for parallel validation. Use for a non-trivial feature, project or bug fix you want fire-and-forget.'
-model: 'Claude Opus 5.5 (copilot)'
 reasoning-effort: xhigh
 hooks:
   Stop:

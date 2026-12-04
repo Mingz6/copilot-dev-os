@@ -1,7 +1,6 @@
 ---
 description: "Expert React 18 frontend engineer — hooks, TypeScript, Nx monorepo, Fluent UI, performance, testing, accessibility."
 name: "Expert React Frontend Engineer"
-model: 'Claude Sonnet 5.5 (copilot)'
 tools: [search, read, edit, execute, web, agent, "context7/resolve-library-id", "context7/query-docs"]
 ---
 

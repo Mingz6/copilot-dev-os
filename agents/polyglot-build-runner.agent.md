@@ -1,7 +1,6 @@
 ---
 description: 'Runs build/compile commands for any language and reports results. Discovers build command from project files if not specified. Spawned by Code Perfectionist and the Zero-Interrupt Orchestrator as a verification step.'
 name: 'Polyglot Build Runner'
-model: 'Claude Sonnet 5.5 (copilot)'
 reasoning-effort: medium
 tools: [search, read, execute]
 ---
