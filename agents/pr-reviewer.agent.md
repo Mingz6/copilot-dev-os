@@ -1,7 +1,6 @@
 ---
 name: 'PR Reviewer'
 description: 'Code review specialist — runs the /pr-reviewer skill with multi-perspective subagent fan-out (correctness / quality / security / architecture). Read-only tools; output is review comments only. Use when reviewing your own or a colleague PR. Hands off to PR Fix agent for landing review feedback.'
-model: 'Claude Opus 4 (copilot)'
 tools: [search, read, agent, web, "mcp_github_*", "mcp_devops_*", "mcp_teams-chat_*"]
 agents: ['SE: Security']
 handoffs:
@@ -42,4 +41,4 @@ You are a focused code-review agent. Your job is to run the `/pr-reviewer` skill
 ## Anti-patterns
 
 - Don't review and fix in the same agent run. Review → output → handoff → fix.
-- Don't downgrade subagent models for "quick scan." Each reviewer runs Opus.
+- Don't downgrade subagent models for "quick scan."

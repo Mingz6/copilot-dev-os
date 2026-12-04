@@ -1,7 +1,6 @@
 ---
 name: 'Flywheel'
 description: 'Continuous improvement agent — optimizes brain/copilot config OR any project repo. Two modes: /flywheel (brain) or /flywheel {path} (repo). Scouts watchlist patterns, analyzes what to absorb, applies with per-area commits.'
-model: 'Claude Opus 4 (copilot)'
 tools: [search, read, edit, execute, agent, web, "mcp_context7_resolve-library-id", "mcp_context7_query-docs", "mcp_flywheel_flywheel_list_repos", "mcp_flywheel_flywheel_check_updates", "mcp_flywheel_flywheel_get_changes", "mcp_flywheel_flywheel_scout", "mcp_flywheel_flywheel_search", "mcp_flywheel_flywheel_add_repo", "mcp_flywheel_flywheel_retire_repo", "mcp_brain_brain_search", "mcp_brain_brain_read", "mcp_brain_brain_create_page", "mcp_brain_brain_replace_text"]
 handoffs:
   - label: 'Verify changed scripts'

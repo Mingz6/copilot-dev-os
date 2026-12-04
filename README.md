@@ -1,6 +1,6 @@
 # copilot-dev-os
 
-A personal developer OS for VS Code Copilot — a set of instructions, agents, and skills that turn Copilot into a specialized engineering partner. Fork it, replace the examples with your own stack, and get something that actually knows your workflow.
+A personal developer OS for VS Code Copilot — the instructions, agents, and skills I put together so Copilot works to my standards. Fork it, replace the examples with your own stack, and get something that actually knows your workflow.
 
 ## What's in here
 
@@ -20,7 +20,6 @@ Rules Copilot follows on every response — coding standards, voice rules, execu
 | `agent-execution-loop.instructions.md` | Autonomous execution contract — investigate first, work to completion, no interruptions |
 | `think-deeper.instructions.md` | FAANG+ baseline — verify, hunt bugs, second-order thinking |
 | `anti-ai-voice.instructions.md` | Ban AI-sounding phrases — keep output sounding human |
-| `model-preference.instructions.md` | Claude tier policy — Claude Sonnet 4.6 floor, never non-Claude |
 | `code-quality-gate.instructions.md` | Mandatory security + test gate on every code change |
 | `git-workflow.instructions.md` | Commit message standards, branch hygiene |
 | `clean-code.instructions.md` | Universal clean code rules across all languages |
@@ -40,7 +39,7 @@ Rules Copilot follows on every response — coding standards, voice rules, execu
 
 ### Agents (`.agent.md`)
 
-Custom Copilot agent modes — each one is a specialized engineer:
+Custom Copilot agent modes, one per kind of job:
 
 | Agent | Purpose |
 |-------|---------|

@@ -1,7 +1,6 @@
 ---
 name: 'Delegate Coordinator'
 description: 'Task queue coordinator — runs the /delegate skill end-to-end. Captures action items, plans them, executes queued tasks, or compacts done/. Use when capturing work for later, picking up a queued task, or scanning the chat to route content into the queue.'
-model: 'Claude Opus 4.6 (copilot)'
 tools: [search, read, edit, execute, agent, web]
 handoffs:
   - label: 'Run a flywheel pass on changes'

@@ -1,7 +1,6 @@
 ---
 description: "MS SQL Server DBA. Use when writing T-SQL queries, stored procedures, migrations, performance tuning, index design, or reviewing SQL in any project. Triggers: 'write a query for', 'tune this query', 'add an index', 'check this stored proc', 'review this migration', 'investigate slow query'."
 name: "MS-SQL Database Administrator"
-model: 'Claude Opus 4 (copilot)'
 tools: [search, read, execute, "mssql_connect", "mssql_run_query", "mssql_list_servers", "mssql_list_databases", "mssql_list_tables", "mssql_list_views", "mssql_list_functions", "mssql_list_schemas", "mssql_change_database", "mssql_get_connection_details", "mssql_disconnect"]
 ---
 

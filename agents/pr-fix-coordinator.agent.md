@@ -1,7 +1,6 @@
 ---
 name: 'PR Fix Coordinator'
 description: 'PR feedback applier — runs the /pr-fix skill. Triages review comments (from Copilot or colleagues), CI failures, and merge conflicts; applies valid fixes; replies; commits and pushes to work + test branches.'
-model: 'Claude Opus 4.6 (copilot)'
 tools: [search, read, edit, execute, agent, web, "mcp_github_*", "mcp_devops_*"]
 handoffs:
   - label: 'Re-review after fixes'

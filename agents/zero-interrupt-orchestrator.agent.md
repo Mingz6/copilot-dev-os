@@ -1,7 +1,6 @@
 ---
 name: 'Zero-Interrupt Orchestrator'
 description: 'Autonomous full-pipeline agent. Takes a project brief, grills once, then executes the entire development lifecycle without stopping: investigate → grill → SDD → implement → TDD → review → fix → verify → loop until perfect. Fan-outs subagents for parallel validation. Use for any non-trivial feature, project, or bug fix where you want fire-and-forget autonomous execution.'
-model: 'Claude Opus 4 (copilot)'
 tools: [search, read, edit, execute, web, agent, "mcp_brain_*", "mcp_context7_*", "mcp_gitkraken_*"]
 agents: ['SE: Security', 'Polyglot Build Runner', 'Explore', 'Code Perfectionist']
 ---

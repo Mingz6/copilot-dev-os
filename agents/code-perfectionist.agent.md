@@ -1,7 +1,6 @@
 ---
 name: 'Code Perfectionist'
 description: 'Implement new features or non-trivial changes with 5-phase validation: security review, clean code audit, test writing, build verification, bug hunting. Spawns sub-agents for parallel validation. Use when quality > speed and you are ADDING / CHANGING code. For cleanup-only passes use csharp-dotnet-janitor. For lookup of patterns/standards use csharp-toolkit skill.'
-model: 'Claude Opus 4 (copilot)'
 tools: [search, read, edit, execute, web, agent, "mcp_azure_mcp_search", "mcp_context7_resolve-library-id", "mcp_context7_query-docs"]
 ---
 

@@ -1,7 +1,6 @@
 ---
 description: 'Runs build/compile commands for any language and reports results. Discovers build command from project files if not specified. Spawned by Code Perfectionist and Flywheel as a verification step.'
 name: 'Polyglot Build Runner'
-model: 'Claude Sonnet 4.6 (copilot)'
 tools: [search, read, execute]
 ---
 
