@@ -46,7 +46,7 @@ Correctness first, then the fewest rounds and the smallest context that get ther
 - **Raw bulk stays out.** Long terminal output goes to a file, then `tail`/`grep`/`jq` the part that matters. Async commands end in `> /tmp/<name>.log 2>&1; echo "exit $?"` so the completion notice is one line.
 - **Wait in slices.** No tool call blocks more than ~4 min: `perl -e 'alarm 240; exec @ARGV' gh run watch <id>`, then again.
 - **Keep the prompt prefix still.** The system prompt, always-on instructions and skill/agent descriptions re-render every round, so editing one mid-chat re-writes the whole context once. Make those edits, and their checks, the turn's last step. Files read through a tool (specs, SKILL.md) can change freely.
-- **Bulk reading goes to a subagent.** Channel sweeps, meeting transcripts, wide code searches: `runSubagent` with `model: "Claude Sonnet 5.5 (copilot)"`, returning a digest with sources. The raw text never enters this chat. Subagents write files even when told not to: check `git status` after one.
+- **Bulk reading goes to a subagent.** Channel sweeps, meeting transcripts, wide code searches: `runSubagent` on a cheaper model, returning a digest with sources. The raw text never enters this chat. Subagents write files even when told not to: check `git status` after one.
 - **One push per fix round** on a PR that isn't a draft: the org ruleset runs a billed Copilot review on every push.
 
 ### When to stop (narrow list)
