@@ -33,7 +33,7 @@ EVENTS=$(tail -n +"$LAST_USER" "$TRANSCRIPT" | jq -r --arg verify "$VERIFY_RE" '
 
 LAST_EDIT=$(grep -nE "^E .*$CODE_RE" <<<"$EVENTS" | tail -n 1 | cut -d: -f1)
 [[ -n "$LAST_EDIT" ]] || exit 0
-tail -n +"$((LAST_EDIT + 1))" <<<"$EVENTS" | grep -qx 'V' && exit 0
+grep -qx 'V' < <(tail -n +"$((LAST_EDIT + 1))" <<<"$EVENTS") && exit 0
 
 STATE_DIR="${TMPDIR:-/tmp}/copilot-verify-edits"
 mkdir -p "$STATE_DIR"
