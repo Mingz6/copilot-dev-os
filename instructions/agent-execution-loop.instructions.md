@@ -47,7 +47,7 @@ Correctness first, then the fewest rounds and the smallest context that get ther
 - **Wait in slices.** No tool call blocks more than ~4 min: `perl -e 'alarm 240; exec @ARGV' gh run watch <id>`, then again.
 - **Keep the prompt prefix still.** The system prompt, always-on instructions and skill/agent descriptions re-render every round, so editing one mid-chat re-writes the whole context once. Make those edits, and their checks, the turn's last step. Files read through a tool (specs, SKILL.md) can change freely.
 - **Bulk reading goes to a subagent.** Channel sweeps, meeting transcripts, wide code searches: `runSubagent` on a cheaper model, returning a digest with sources. The raw text never enters this chat. Subagents write files even when told not to: check `git status` after one.
-- **One push per fix round** on a PR that isn't a draft: the org ruleset runs a billed Copilot review on every push.
+- **One push per fix round** on a PR that isn't a draft.
 
 ### When to stop (narrow list)
 

@@ -81,6 +81,3 @@ Any text, your replies to the user included: banned phrases and the abbreviation
 Every PR and issue in a message someone else reads is a link that says which it is:
 `[api PR #3524](url)`, then `[PR #3525](url)` once the repo is named, `[issue #3526](url)`.
 A bare `#3524` reads like a ticket number.
-
-If a colleague asks whether something was AI-generated, move the record-shaped content out,
-restate the point in a sentence or two, and run the Density Test twice on your next few messages to them.
